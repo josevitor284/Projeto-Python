@@ -1,0 +1,4 @@
+1|JOSE|zecapatrao08@gmail.com|zep
+2|joao assis|joao00|joao13
+3|vitoria|vicfgrs|vic
+4|abner|0000|1111
